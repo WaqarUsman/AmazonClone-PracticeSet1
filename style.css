@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    font-family: Arial;
+    box-sizing: border-box;
+}
+.nav-bar {
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+.nav-logo {
+    height: 50px;
+    width: 100px;
+}
+.logo { 
+    background-image: url(logo.png);
+    background-size: cover;
+    height: 50px;
+    width: 100%;
+}
+.border {
+    border: 1.5px solid transparent;
+}
+.border:hover {
+    border: 1.5px solid white;
+}
+/** box2 **/
+.address-first {
+    font-size: 0.8rem;
+    color: #cccccc;
+    margin-left: 20px;
+}
+.address-second {
+    font-size: 1rem;
+}
+.address-icon {
+    display: flex;
+    align-items: center;
+}
+/** box3 **/
+.nav-search {
+    display: flex;
+    justify-content: space-evenly;
+    width: 620px;
+    height: 40px;
+    background-color: aqua;
+    border-radius: 3px;
+}
+.search-select {
+    background-color: #e6e6e6;
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+    border: none;
+}
+.search-input {
+    border: none;
+    width: 100%;
+    font-size: 1rem;
+}
+.search-icon {
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2Srem;
+    background-color: #febd68;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+    color: black;
+} 
+/** box4 **/  
+.nav-lang {
+    width: 70px;
+    height: 55px;
+    background-color: transparent;
+    display: flex;
+    align-items: last baseline;
+}
+.lang-flag {
+    background-image: url(usa.png);
+    width: 21px;
+    height: 16px;
+    background-size: cover;
+}
